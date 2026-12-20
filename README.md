@@ -15,7 +15,7 @@ Plain HTML and one stylesheet (`assets/style.css`), with no build step or depend
 
 - **Support email:** search for `snapmovieshow.app@gmail.com` and replace every match.
 - **App Store link:** when the app is live, change the hero button in `index.html` to the App Store URL and label it "Download on the App Store" (use Apple's official badge).
-- **Screenshots:** replace the CSS phone mockups in the "Swipe, match, play" section with real screenshots in `assets/img/screens/`.
+- **Screenshots:** `assets/img/screens/` holds web JPEGs and full-size PNGs of the App Store set (source: project files design/screenshots/app-store/).
 - **Privacy policy:** update the effective date whenever the app's data practices change.
 
 ## Publishing
