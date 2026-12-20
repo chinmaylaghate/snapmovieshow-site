@@ -256,7 +256,7 @@ details p, details ul, details ol { color: var(--text-2); margin-top: 0; }
 .site-footer a { color: var(--text-2); text-decoration: none; }
 .site-footer a:hover { color: var(--text-1); }
 
-/* Real screenshots in Apple's iPhone 18 Pro Max bezel */
+/* Real screenshots in a custom-drawn iPhone frame */
 .device-shot { display: block; width: 100%; height: auto; filter: drop-shadow(0 24px 40px rgba(0,0,0,.45)); }
 .hero-shot { width: min(320px, 80vw); margin: 0 auto; }
 .gallery { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 16px; margin: 0 -20px; }
