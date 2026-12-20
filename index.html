@@ -18,6 +18,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<div class="progress" aria-hidden="true"></div>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./"><img src="assets/img/icon-64.png" alt="" width="32" height="32">SnapMovieShow</a>
@@ -33,43 +34,74 @@
 <main id="main">
 
   <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="orb orb-blue" data-depth="0.18"></span>
+      <span class="orb orb-pink" data-depth="0.28"></span>
+      <span class="orb orb-amber" data-depth="0.4"></span>
+      <span class="grain"></span>
+    </div>
     <div class="wrap">
-      <div>
-        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>On the App Store January 12, 2027</span>
-        <h1 id="hero-title">Movie night,<br><span class="hl">decided in a snap.</span></h1>
-        <p class="lede">Find what you'll both love, on the services you already have. SnapMovieShow learns each person's taste and finds the pick everyone is happy with, in under two minutes.</p>
-        <div class="cta-row">
+      <div class="hero-copy">
+        <span class="eyebrow  rise"><span class="dot" aria-hidden="true"></span>On the App Store January 12, 2027</span>
+        <h1 id="hero-title" class="rise">Movie night,<br><span class="hl">decided in a snap.</span></h1>
+        <p class="lede  rise">Find what you'll both love, on the services you already have. SnapMovieShow learns each person's taste and finds the pick everyone is happy with, in under two minutes.</p>
+        <div class="cta-row  rise">
           <!-- When the app is live, point this at the App Store URL and change the label to "Download on the App Store". -->
           <a class="btn btn-primary store-badge" href="#features" aria-label="Coming to the App Store on January 12, 2027: see features">
             <small>Coming Jan 12 on the</small>App Store
           </a>
           <a class="btn btn-secondary" href="#how">See how it works</a>
         </div>
-        <p class="fine">Free. No ads, no subscriptions, no sign-up. iPhone, iPhone Duo and iPad.</p>
+        <p class="fine  rise">Free. No ads, no subscriptions, no sign-up. iPhone, iPhone Duo and iPad.</p>
       </div>
 
-      <div class="phones">
-        <img class="device-shot hero-shot" src="assets/img/screens/01-swipe-web.webp" width="588" height="1200" alt="SnapMovieShow on iPhone: the swipe deck with a green YES stamp on Dead Poets Society and both people's votes">
+      <div class="hero-stage" aria-hidden="false">
+        <img class="device-shot stage-back" data-depth="-0.12" src="assets/img/screens/02-tonight-web.webp" width="588" height="1200" alt="" loading="eager">
+        <img class="device-shot stage-front" data-depth="0.08" src="assets/img/screens/01-swipe-web.webp" width="588" height="1200" alt="SnapMovieShow on iPhone: the swipe deck with a green YES stamp on Dead Poets Society and both people's votes">
+        <span class="float-chip chip-match" data-depth="0.3"><span class="heart" aria-hidden="true">&#9829;</span> It's a match!</span>
+        <span class="float-chip chip-score" data-depth="0.22"><b>81%</b> movie-compatible</span>
       </div>
     </div>
+    <a class="scroll-cue" href="#marquee" aria-label="Scroll to learn more"><span></span></a>
   </section>
 
-  <section id="how" aria-labelledby="how-title">
+  <div class="marquee" id="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Stop scrolling.</span><i></i><span>Start watching.</span><i></i><span>One pick.</span><i></i><span>Everyone's happy.</span><i></i>
+      <span>Stop scrolling.</span><i></i><span>Start watching.</span><i></i><span>One pick.</span><i></i><span>Everyone's happy.</span><i></i>
+    </div>
+  </div>
+
+  <section id="how" class="story" aria-labelledby="how-title">
     <div class="wrap">
-      <h2 id="how-title">From "what should we watch?" to play</h2>
-      <p class="section-lede">Forty minutes of scrolling, five apps, two opinions, and the movie still isn't on. Here's the shortcut.</p>
-      <div class="beats">
-        <div class="beat">
-          <p class="quote">Tell it what you each love, once.</p>
-          <p>Start a household with your iCloud account, invite your partner with a link, pick your country and the services you pay for, and tap a few favourites each.</p>
-        </div>
-        <div class="beat">
-          <p class="quote">Swipe 20 cards together.</p>
-          <p>Each night, start a Tonight session. You both swipe the same deck, ranked for the two of you and filtered to what's on your services right now.</p>
-        </div>
-        <div class="beat">
-          <p class="quote">It's a match. Press play.</p>
-          <p>The moment you both say yes, both phones light up. No exact match? You get the three best compromises, so nobody is left unhappy.</p>
+      <div class="story-head reveal">
+        <h2 id="how-title">From "what should we watch?" to play</h2>
+        <p class="section-lede">Forty minutes of scrolling, five apps, two opinions, and the movie still isn't on. Here's the shortcut.</p>
+      </div>
+      <div class="story-grid">
+        <ol class="story-steps">
+          <li class="story-step is-active" data-screen="0">
+            <span class="step-num">01</span>
+            <h3>Tell it what you each love, once.</h3>
+            <p>Start a household with your iCloud account, invite your partner with a link, pick your country and the services you pay for, and tap a few favourites each.</p>
+          </li>
+          <li class="story-step" data-screen="1">
+            <span class="step-num">02</span>
+            <h3>Swipe 20 cards together.</h3>
+            <p>Each night, start a Tonight session. You both swipe the same deck, ranked for the two of you and filtered to what's on your services right now.</p>
+          </li>
+          <li class="story-step" data-screen="2">
+            <span class="step-num">03</span>
+            <h3>It's a match. Press play.</h3>
+            <p>The moment you both say yes, both phones light up. No exact match? You get the best compromises, so nobody is left unhappy.</p>
+          </li>
+        </ol>
+        <div class="story-device" aria-hidden="true">
+          <div class="story-sticky">
+            <img class="device-shot is-active" src="assets/img/screens/03-services-web.webp" width="588" height="1200" alt="">
+            <img class="device-shot" src="assets/img/screens/01-swipe-web.webp" width="588" height="1200" alt="" loading="lazy">
+            <img class="device-shot" src="assets/img/screens/04-details-web.webp" width="588" height="1200" alt="" loading="lazy">
+          </div>
         </div>
       </div>
     </div>
@@ -77,50 +109,50 @@
 
   <section id="features" aria-labelledby="features-title">
     <div class="wrap">
-      <h2 id="features-title">Built for two opinions (or five)</h2>
+      <h2 id="features-title" class="reveal">Built for two opinions (or five)</h2>
       <p class="section-lede">Swipe apps only show where your likes overlap. SnapMovieShow remembers each person's taste, plays fair when tastes differ, and only shows titles you can watch tonight.</p>
       <div class="features">
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="#FFB020"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8zM19 14l.9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9zM5 15l.7 1.6L7.3 17.3l-1.6.7L5 19.6l-.7-1.6L2.7 17.3l1.6-.7z"/></svg></div>
           <h3>Snap Pick</h3>
           <p>One tap for ready-made picks for tonight, chosen from both your profiles. No swiping needed.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#FF4F7B" stroke-width="2"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg></div>
           <h3>A fair match</h3>
           <p>Every pick is scored for each person, and the group score protects whoever is least happy, so one strong opinion can't steamroll the other.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#5AC8FA" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M17 15l2 2 3-4" stroke="#30D158"/></svg></div>
           <h3>Why this pick</h3>
           <p>See why a title suits each of you, like "your thrillers, her slow-burn dramas", with a score bar per person.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#FFB020" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9.5v5l4-2.5z" fill="#FFB020"/></svg></div>
           <h3>Decide from one card</h3>
           <p>Trailer, plot and tone, cast and crew, IMDb and Rotten Tomatoes scores, where to stream and related titles, all on one screen.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#30D158" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
           <h3>Only your services</h3>
           <p>Pick your country and your subscriptions. Every card is something you can watch tonight, with a "You have this" badge.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#BF5AF2" stroke-width="2"><circle cx="8" cy="12" r="5"/><circle cx="16" cy="12" r="5"/><text x="12" y="14.5" font-size="6" text-anchor="middle" fill="#BF5AF2" stroke="none" font-weight="800">%</text></svg></div>
           <h3>Taste compatibility</h3>
           <p>"You two are 78% movie-compatible", with where you agree and where you clash. Made to share.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#FF9F0A" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div>
           <h3>Watchlist and history</h3>
           <p>A shared "Saved for later" list, a history of what you've watched, and a quick next-day rating that makes tomorrow's picks better.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#64D2FF" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
           <h3>Free and private</h3>
           <p>No ads, no paywall, no sign-up, no tracking. Your household lives in your own iCloud.</p>
         </article>
-        <article class="feature">
+        <article class="feature reveal">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#FFD60A" stroke-width="2"><circle cx="7" cy="9" r="3"/><circle cx="17" cy="9" r="3"/><circle cx="12" cy="15" r="2.5"/><path d="M2 20c.5-3 2.5-5 5-5M22 20c-.5-3-2.5-5-5-5"/></svg></div>
           <h3>Family mode <span class="tag">Coming next</span></h3>
           <p>Up to six people, kid profiles with age limits, parent vetoes and pass-the-phone mode for movie night with the kids.</p>
@@ -129,9 +161,9 @@
     </div>
   </section>
 
-  <section id="screens" aria-labelledby="screens-title">
+  <section id="screens" class="screens-band" aria-labelledby="screens-title">
     <div class="wrap center">
-      <h2 id="screens-title">See it in action</h2>
+      <h2 id="screens-title" class="reveal">See it in action</h2>
       <p class="section-lede">Dark like the moment the cinema lights go down, with one bright amber button for the decision.</p>
       <div class="gallery" role="list">
         <figure role="listitem"><a href="assets/img/screens/01-swipe-iphone.png"><img class="device-shot" src="assets/img/screens/01-swipe-web.webp" width="588" height="1200" loading="lazy" alt="Swipe together: the swipe deck with a YES stamp and both people's votes"></a><figcaption>Swipe together</figcaption></figure>
@@ -146,20 +178,20 @@
 
   <section id="devices" aria-labelledby="devices-title">
     <div class="wrap">
-      <h2 id="devices-title">On every screen in the house</h2>
+      <h2 id="devices-title" class="reveal">On every screen in the house</h2>
       <p class="section-lede">One household, shared across every Apple device you own. Start a session on the iPad and your partner joins from their iPhone.</p>
       <div class="devices">
-        <div class="device">
+        <div class="device reveal">
           <div class="shape" aria-hidden="true"><i style="width:56px;height:112px"></i></div>
           <h3>iPhone</h3>
           <p>Swipe with one thumb on the sofa. Works on iOS 18 and later.</p>
         </div>
-        <div class="device">
+        <div class="device reveal">
           <div class="shape" aria-hidden="true"><i style="width:56px;height:96px"></i><i style="width:112px;height:96px;margin-left:12px"></i></div>
           <h3>iPhone Duo</h3>
           <p>Folded, it's the iPhone layout. Unfold mid-swipe and the deck opens into the wide layout without losing your place.</p>
         </div>
-        <div class="device">
+        <div class="device reveal">
           <div class="shape" aria-hidden="true"><i style="width:150px;height:106px"></i></div>
           <h3>iPad</h3>
           <p>A sidebar, a wide poster grid and the detail card beside the list. Landscape, Split View and Slide Over.</p>
@@ -171,7 +203,7 @@
   <section class="privacy-band" id="private" aria-labelledby="private-title">
     <div class="wrap">
       <div>
-        <h2 id="private-title">Free. Private. Yours.</h2>
+        <h2 id="private-title" class="reveal">Free. Private. Yours.</h2>
         <p class="section-lede" style="margin-bottom:20px">SnapMovieShow has no ads, no subscriptions and no in-app purchases. There's no account to create and no server of ours holding your data. Your household lives in your own iCloud, shared only with the people you invite.</p>
         <a href="privacy.html">Read the privacy policy</a>
       </div>
@@ -228,5 +260,6 @@
     </nav>
   </div>
 </footer>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
