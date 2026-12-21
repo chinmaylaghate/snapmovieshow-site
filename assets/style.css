@@ -394,3 +394,16 @@ details p, details ul, details ol { color: var(--text-2); margin-top: 0; }
 .hero-stage { animation: rise 1.2s .2s var(--ease-out) both; }
 @keyframes rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
 @media (min-width: 901px) { .hero h1 .hl { white-space: nowrap; } }
+
+/* How it works: detail lists and per-step shots on small screens */
+.story-step { min-height: 80vh; }
+.step-points { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; max-width: 32em; }
+.step-points li { position: relative; padding-left: 28px; color: var(--text-2); font-size: 16px; }
+.step-points li::before { content: ""; position: absolute; left: 0; top: .55em; width: 14px; height: 8px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--icon-blue) 50%, var(--icon-pink) 50%); }
+.step-shot { display: none; }
+.story-foot { margin: 24px 0 0; color: var(--text-3); text-align: center; font-size: 15px; }
+@media (max-width: 820px) {
+  .story-step { min-height: auto; padding: 28px 0; border-top: 1px solid var(--border); }
+  .step-shot { display: block; width: min(240px, 66vw); margin: 24px auto 0; }
+}
